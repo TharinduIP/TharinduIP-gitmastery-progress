@@ -56,14 +56,5 @@
       "You have successfully undone the init operation!"
     ],
     "status": "Completed"
-  },
-  {
-    "exercise_name": "remote-control",
-    "started_at": 1797511566.802869,
-    "completed_at": 1797511731.744518,
-    "comments": [
-      "That is not the right Github url!"
-    ],
-    "status": "Incomplete"
   }
 ]
